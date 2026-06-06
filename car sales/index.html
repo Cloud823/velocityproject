@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Velocity Motors | Premium Car Sales Like cars.com</title>
+    <!-- Font Awesome Icons & Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar with real dealership feel -->
+    <header class="main-header">
+        <div class="logo-area">
+            <i class="fas fa-car-side"></i>
+            <span>VELOCITY <span class="light">MOTORS</span></span>
+        </div>
+        <div class="header-right">
+            <div class="contact-badge"><i class="fas fa-phone-alt"></i> (888) 492-8375</div>
+            <div class="location-badge"><i class="fas fa-map-marker-alt"></i> Los Angeles, CA</div>
+            <div class="user-icon"><i class="fas fa-user-circle"></i></div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Overlay and Search vibe -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Find Your <span>Perfect Drive</span></h1>
+            <p>Over 300+ premium vehicles. Real-time pricing, HD photos, and full spec sheets.</p>
+            <div class="hero-stats">
+                <span><i class="fas fa-check-circle"></i> Certified Inventory</span>
+                <span><i class="fas fa-shield-alt"></i> 5-Year Warranty Included</span>
+                <span><i class="fas fa-dollar-sign"></i> Best Price Guarantee</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Filter Bar - Like Major Auto Sites -->
+    <div class="filter-container">
+        <div class="filter-grid">
+            <div class="filter-group">
+                <label><i class="fas fa-car"></i> Make</label>
+                <select id="filterMake">
+                    <option value="">All Makes</option>
+                    <option value="BMW">BMW</option>
+                    <option value="Mercedes-Benz">Mercedes-Benz</option>
+                    <option value="Porsche">Porsche</option>
+                    <option value="Audi">Audi</option>
+                    <option value="Lexus">Lexus</option>
+                    <option value="Ford">Ford</option>
+                    <option value="Chevrolet">Chevrolet</option>
+                    <option value="Tesla">Tesla</option>
+                    <option value="Toyota">Toyota</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label><i class="fas fa-gas-pump"></i> Fuel</label>
+                <select id="filterFuel">
+                    <option value="">All Types</option>
+                    <option value="Gasoline">Gasoline</option>
+                    <option value="Hybrid">Hybrid</option>
+                    <option value="Electric">Electric</option>
+                    <option value="Diesel">Diesel</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label><i class="fas fa-dollar-sign"></i> Max Price</label>
+                <input type="number" id="filterMaxPrice" placeholder="Any" step="5000">
+            </div>
+            <div class="filter-group">
+                <label><i class="fas fa-tachometer-alt"></i> Max Mileage</label>
+                <input type="number" id="filterMileage" placeholder="Any miles">
+            </div>
+            <div class="filter-group">
+                <label><i class="fas fa-calendar-alt"></i> Min Year</label>
+                <select id="filterYear">
+                    <option value="">Any Year</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                    <option value="2023">2023</option>
+                    <option value="2022">2022</option>
+                    <option value="2021">2021</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label><i class="fas fa-sliders-h"></i> Drivetrain</label>
+                <select id="filterDrivetrain">
+                    <option value="">All</option>
+                    <option value="AWD">AWD</option>
+                    <option value="RWD">RWD</option>
+                    <option value="FWD">FWD</option>
+                    <option value="4WD">4WD</option>
+                </select>
+            </div>
+            <div class="filter-actions">
+                <button id="clearFiltersBtn"><i class="fas fa-eraser"></i> Reset All</button>
+            </div>
+        </div>
+        <div class="results-count" id="resultsCount">Showing 0 vehicles</div>
+    </div>
+
+    <!-- Vehicle Grid Container -->
+    <div class="inventory-section">
+        <div class="cars-grid" id="carsGrid"></div>
+    </div>
+
+    <!-- Modal for Detailed View with Complete Specs -->
+    <div id="carModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalDetailedView"></div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <p><i class="far fa-copyright"></i> 2026 Velocity Motors — Real inventory, transparent pricing. All images for demonstration.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
